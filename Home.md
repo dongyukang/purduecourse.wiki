@@ -8,4 +8,4 @@ I developed this package in the hope to minimize the working process of using Pu
 ## Introduction    
 
 As this package is based on the Purdue API, requesting to the web to obtain the data is necessary.
-Thus, it requires to have [GuzzleHttp](https://github.com/guzzle/guzzle) package in your composer.json file. 
+Thus, it requires to have a [GuzzleHttp](https://github.com/guzzle/guzzle) package installed in your composer.json file. 
