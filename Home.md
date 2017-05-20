@@ -1,11 +1,11 @@
-# Laravel Purdue University Course Api Package
+## Laravel Purdue University Course Api Package
 
-## Synopsis
+### Synopsis
 
 This Laravel package completely depends on [Purdue Api](https://github.com/Purdue-io/PurdueApi).
 I developed this package in the hope to minimize the working process of using Purdue Course API, at the same time, to focus mostly on what we want to build rather than spend too much time on writing long queries. I believe that my primary goal of making the Purdue API as easily usable and approachable as possible in PHP is getting successful and hope it will be further developed and upgraded in the future.
 
-## Introduction    
+### Introduction    
 
 As this package is based on the Purdue API, requesting to the web to obtain the data is necessary.
 Thus, it requires to have a [GuzzleHttp](https://github.com/guzzle/guzzle) package installed in your composer.json file. 
