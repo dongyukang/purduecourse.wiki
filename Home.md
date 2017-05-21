@@ -1,5 +1,3 @@
-## Purdue Course
-
 ![Intro](https://github.com/dongyukang/PurdueCourse/blob/master/src/Purdue%20Course.png)
 
 ***
