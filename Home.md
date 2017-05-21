@@ -10,7 +10,7 @@ I developed this package, because I wanted to ease off the process of using Purd
 ### Introduction    
 
 As this package is based on the Purdue API, requesting to the web to obtain the data is necessary.
-Thus, it requires to have a [GuzzleHttp](https://github.com/guzzle/guzzle) package installed in your composer.json file.
+Thus, it requires to use a [GuzzleHttp](https://github.com/guzzle/guzzle) package.
 
 ### Purpose and Usage
 
