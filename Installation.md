@@ -10,5 +10,5 @@ composer require dongyukang/purduecourse
 
 ## Setup
 
-Register ```DongyuKang\PurdueCourse\PurdueCourseServiceProvider``` in 'providers' array.
+Register ```DongyuKang\PurdueCourse\PurdueCourseServiceProvider``` in 'providers' array of ```config/app.php```.
  
