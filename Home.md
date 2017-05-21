@@ -18,7 +18,7 @@ Thus, it requires to have a [GuzzleHttp](https://github.com/guzzle/guzzle) packa
 
 I developed this package primarily to reduce amount of time and code that I should spend and write to retrieve Purdue course data. 
 
-For instance, if you want to look up ALL the data, such as Sections, Instructors or Capacity of 'CS 180' during Fall semester of 2016. You will only write a single line of code,
+For instance, if you want to look up ALL the data of 'CS 180' during Fall semester of 2016. You will only write a single line of code,
  
 ```php
 Purdue::fall(2016)->course('cs 180')->all();
