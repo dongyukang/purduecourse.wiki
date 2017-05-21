@@ -22,5 +22,5 @@ For instance, if you want to look up every data of 'CS 180' during Fall semester
 Purdue::fall(2016)->course('cs 180')->all();
 ``` 
 
-instead of lines of sending requests, writing queries, parsing data and all other time consuming tasks, this package will take care of every repeating process. 
+instead of lines of sending requests, writing queries, parsing data and all other time consuming tasks, this package will take care of every long and repeating process. 
 
