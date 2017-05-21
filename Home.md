@@ -1,4 +1,4 @@
-![Intro](https://github.com/dongyukang/PurdueCourse/blob/master/src/Purdue%20Course.png)
+![Intro](http://i.imgur.com/Q75Yyrr.png)
 
 ***
 
