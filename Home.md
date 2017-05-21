@@ -1,6 +1,6 @@
 ## Purdue Course
 
-![Intro](https://github.com/dongyukang/PurdueCourse/blob/master/src/Screen%20Shot%202017-05-20%20at%207.21.50%20PM.png)
+![Intro](https://github.com/dongyukang/PurdueCourse/blob/master/src/Purdue%20Course.png)
 
 ***
 
