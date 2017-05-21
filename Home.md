@@ -24,7 +24,7 @@ Purdue::fall(2016)->course('cs 180')->all();
 
 instead of lines of sending requests, writing queries, parsing data and all other time consuming tasks, this package will take care of every long and repeating process. 
 
-Below is the result data that you will get from the code above.
+Below is a screenshot of result data that you will get from the code above.
 
 ![Result](http://i.imgur.com/bHTI9p3.png)
 
