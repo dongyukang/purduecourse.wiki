@@ -7,3 +7,8 @@ This package assumes that you have [GuzzleHttp](https://github.com/guzzle/guzzle
 ```
 composer require dongyukang/purduecourse
 ```
+
+## Setup
+
+Register ```DongyuKang\PurdueCourse\PurdueCourseServiceProvider``` in 'providers' array.
+ 
