@@ -1,6 +1,6 @@
 # Installing and Setting Up the Package
 
-This package requires to a [GuzzleHttp](https://github.com/guzzle/guzzle) package.
+This package requires a [GuzzleHttp](https://github.com/guzzle/guzzle) package.
 
 ## Installing
 
