@@ -11,4 +11,12 @@ composer require dongyukang/purduecourse
 ## Setup
 
 Register ```DongyuKang\PurdueCourse\PurdueCourseServiceProvider``` in 'providers' array of ```config/app.php```.
+
+## Usage
+
+If you want to use Facade, then add 
+
+``` use DongyuKang\PurdueCourse\Facades\Purdue; ``` 
+
+on the section.
  
