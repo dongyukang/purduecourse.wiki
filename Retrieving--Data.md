@@ -38,7 +38,7 @@ However, users do not have to define term. In this case, current term based on u
 For instance, if user wants to pull data of 'CS 180' of current term, then user may write a line
 
 ```
-Purdue::course('cs 180')->all();
+Purdue::course('cs 180')->all(); // if current term is fall 2017, then the termId corresponding to 'fall 2017' will be used. 
 ```
 
 
