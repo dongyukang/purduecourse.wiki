@@ -32,5 +32,14 @@ There are three public methods that user can access.
 
 ### Course (Class inherited from Term class)
 
+This class is inherited from 'Term' class. Every course data is pulled based on term given.
+However, users do not have to define term, in this case, current term based on user's calendar will be used.
+
+For instance, if user wants to pull data of 'CS 180' of current term, then user may write a line
+
+```
+Purdue::course('cs 180')->all();
+```
+
 
 
