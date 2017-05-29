@@ -64,8 +64,7 @@ There are six public **course** properties that user can access.
    - Method Chaining <br>
      According to [Purdue API Entities Hierarchy](https://github.com/Purdue-io/PurdueApi/wiki/OData-Entities), 
      endpoint 'Courses' has 'Classes', and 'Classes' has 'Sections', and 'Sections' has 'Meetings', and 'Meetings' 
-     has 'Instructors'. Although 'Courses' itself does not depend on 'Term', 'Classes' and below entities will be 
-     depended on which term user wants to pull.     
+     has 'Instructors'.     
       - all() <br>
         When using all() method, such as ``` Purdue::fall(2016)->course('cs 180')->all(); ```, then every entities 
         will be returned. (From 'Classes' ~ 'Instructors')
