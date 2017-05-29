@@ -7,4 +7,9 @@ In this process, a ```HttpRequestManager``` is a trait that requests to the uri 
 
 ## Classes, Traits and Methods
 
-### Term
+### Term (Class)
+
+### Course (Class inherited from Term)
+
+
+
