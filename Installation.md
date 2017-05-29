@@ -18,5 +18,5 @@ If you want to use Facade, then add
 
 ``` use DongyuKang\PurdueCourse\Facades\Purdue; ``` 
 
-on the section.
+on the top section.
  
