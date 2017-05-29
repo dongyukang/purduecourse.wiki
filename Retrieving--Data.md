@@ -17,10 +17,10 @@ Every request is made based on 'TermId' to reduce amount of data to pull or retu
 
 There are four public properties that user can access. 
 
- - $termId ex) ``` Purdue::summer(2015)->termId ```
- - $termName ex) ``` Purdue::summer(2015)->termName ```
- - $termBegin ex) ``` Purdue::summer(2015)->termBegin ```
- - $termEnd ex) ``` Purdue::summer(2015)->termEnd ```
+ - $termId ex) => ``` Purdue::summer(2015)->termId ```
+ - $termName ex) =>``` Purdue::summer(2015)->termName ```
+ - $termBegin ex) => ``` Purdue::summer(2015)->termBegin ```
+ - $termEnd ex) => ``` Purdue::summer(2015)->termEnd ```
 
 
 ### Course (Class inherited from Term class)
