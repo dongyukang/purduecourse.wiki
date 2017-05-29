@@ -9,7 +9,9 @@ In this process, a ```HttpRequestManager``` is a trait that requests to the uri 
 
 ### Term (Class)
 
-In this package, this class is the root class. Every   
+In this package, this class is the root class. 
+
+Every request is made based on 'TermId' to reduce amount of data to pull or return.    
 
 ### Course (Class inherited from Term class)
 
