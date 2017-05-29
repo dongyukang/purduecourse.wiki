@@ -9,7 +9,9 @@ In this process, a ```HttpRequestManager``` is a trait that requests to the uri 
 
 ### Term (Class)
 
-### Course (Class inherited from Term)
+In this package, this class is the root class. Every   
+
+### Course (Class inherited from Term class)
 
 
 
