@@ -13,6 +13,15 @@ In this package, this class is the root class.
 
 Every request is made based on 'TermId' to reduce amount of data to pull or return.    
 
+#### Properties
+
+There are four public properties that user can access. 
+
+ - $termId
+ - $termName
+ - $termBegin
+ - $termEnd
+
 ### Course (Class inherited from Term class)
 
 
