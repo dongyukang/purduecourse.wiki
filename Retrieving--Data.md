@@ -86,6 +86,10 @@ There are six public **course** properties that user can access.
         5. Title
         6. CreditHours
         7. Description
+   - Usage <br>
+     ```
+     Purdue::fall(2016)->subject('cs')->getSubjectDetails();
+     ```
 
 
 
