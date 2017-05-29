@@ -69,6 +69,25 @@ There are six public **course** properties that user can access.
         When using all() method, such as ``` Purdue::fall(2016)->course('cs 180')->all(); ```, then every entities 
         will be returned during fall 2016 semester. (From 'Classes' ~ 'Instructors')
       - only() // still in development  
+ - subjects() <br>
+   Returns all of subjects such as 'CS' in abbreviated form.<br>
+   ```
+   Purdue::fall(2015)->subjects();
+   ```
+
+ - subject($subject_abbv)<br>
+   - Method Chaining <br> 
+      - getSubjectDetails() <br>
+        Return all of subject details. <br>
+        1. CourseId
+        2. CourseClusterId
+        3. Number
+        4. SubjectId
+        5. Title
+        6. CreditHours
+        7. Description
+
+
 
     
 
