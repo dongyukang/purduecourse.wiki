@@ -15,31 +15,62 @@ Every request is made based on 'TermId' to reduce amount of data to pull or retu
 
 #### Properties
 
-There are four public properties that user can access. 
+There are four public term properties that user can access. 
 
- - $termId ex) => ``` Purdue::summer(2015)->termId ```
- - $termName ex) =>``` Purdue::summer(2015)->termName ```
- - $termBegin ex) => ``` Purdue::summer(2015)->termBegin ```
- - $termEnd ex) => ``` Purdue::summer(2015)->termEnd ```
+ - **$termId** ex) => ``` Purdue::summer(2015)->termId ```
+ - **$termName** ex) =>``` Purdue::summer(2015)->termName ```
+ - **$termBegin** ex) => ``` Purdue::summer(2015)->termBegin ```
+ - **$termEnd** ex) => ``` Purdue::summer(2015)->termEnd ```
 
 #### Methods
 
 There are three public methods that user can access.
 
- - spring($year)
- - summer($year)
- - fall($year)
+ - **spring($year)**
+ - **summer($year)**
+ - **fall($year)**
 
 ### Course (Class inherited from Term class)
 
-This class is inherited from 'Term' class. Every course data is pulled based on term given.
+This class is inherited from 'Term' class. Every **course data** is pulled based on termId given.
 However, users do not have to define term. In this case, current term based on user's calendar will be used.
 
-For instance, if user wants to pull data of 'CS 180' of current term, then user may write a line
+For instance, if user wants to pull data of 'CS 180' of current term, then user may write a line.
 
 ```
-Purdue::course('cs 180')->all(); // if current term is fall 2017, then the termId corresponding to 'fall 2017' will be used. 
+Purdue::course('cs 180')->all();  
 ```
 
+If current term is Fall 2017, then termId corresponding to the given term will be used.
+
+#### Properties
+
+There are six public **course** properties that user can access.
+
+ - **$subject**: Subject entity.
+ - **$course_number**: Course number in a five digit string.
+ - **$creditHours**: Numeric value of credits for the course.
+ - **$title**: Title of the course, ex) 'Multivariate Calculus'
+ - **$courseId**: A unique identifier for a specific course.
+ - **$description**: Course description and/or notes ex) 'Evening Exams Required.'
+
+#### Example Usage
+  - Accessing credit hours for 'cs 180'. <br>
+    ``` Purdue::course('cs 180')->creditHours; // 4.0```
+
+#### Methods
+ - course($course) <br>
+   This method pulls all information about $course. **$course must be separated by one space ex) 'CS 180'**.<br>
+   - Method Chaining <br>
+     According to [Purdue API Entities Hierarchy](https://github.com/Purdue-io/PurdueApi/wiki/OData-Entities), 
+     endpoint 'Courses' has 'Classes', and 'Classes' has 'Sections', and 'Sections' has 'Meetings', and 'Meetings' 
+     has 'Instructors'. Although 'Courses' itself does not depend on 'Term', 'Classes' and below entities will be 
+     depended on which term user wants to pull.     
+      - all() <br>
+        When using all() method, such as ``` Purdue::fall(2016)->course('cs 180')->all(); ```, then every entities 
+        will be returned. (From 'Classes' ~ 'Instructors')
+      - only() // still in development  
+
+    
 
 
