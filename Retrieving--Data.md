@@ -15,7 +15,7 @@ Every request is made based on 'TermId' to reduce amount of data to pull or retu
 
 #### Properties
 
-There are four public term properties that user can access. 
+There are five public term properties that user can access. 
 
  - **$termId** ex) => ``` Purdue::summer(2015)->termId ```
  - **$termName** ex) =>``` Purdue::summer(2015)->termName ```
@@ -25,7 +25,7 @@ There are four public term properties that user can access.
 
 #### Methods
 
-There are three public methods that user can access.
+There are four public methods that user can access.
 
  - **spring($year)**
  - **summer($year)**
