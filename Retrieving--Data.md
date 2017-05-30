@@ -21,6 +21,7 @@ There are four public term properties that user can access.
  - **$termName** ex) =>``` Purdue::summer(2015)->termName ```
  - **$termBegin** ex) => ``` Purdue::summer(2015)->termBegin ```
  - **$termEnd** ex) => ``` Purdue::summer(2015)->termEnd ```
+ - **$termCode** ex) => ``` Purdue::summer(2015)->termCode ```
 
 #### Methods
 
@@ -29,6 +30,7 @@ There are three public methods that user can access.
  - **spring($year)**
  - **summer($year)**
  - **fall($year)**
+ - **currentTerm()**
 
 ### Course (Class inherited from Term class)
 
