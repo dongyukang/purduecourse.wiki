@@ -58,7 +58,9 @@ There are six public **course** properties that user can access.
 
 #### Example Usage
   - Accessing credit hours for 'cs 180'. <br>
-    ``` Purdue::course('cs 180')->creditHours; // 4.0```
+    ``` 
+    Purdue::course('cs 180')->creditHours; // 4.0
+    ```
 
 #### Methods
  - course($course) <br>
@@ -71,6 +73,11 @@ There are six public **course** properties that user can access.
         When using all() method, such as ``` Purdue::fall(2016)->course('cs 180')->all(); ```, then every entities 
         will be returned during fall 2016 semester. (From 'Classes' ~ 'Instructors')
       - only() // still in development  
+ - countCourses() <br>
+   It returns a number of courses. For example, 'PHYS 172' has two courses, regular and honors. 
+   ```
+   Purdue::course('phys 172')->countCourses(); // 2
+   ```
  - subjects() <br>
    Returns all of subjects such as 'CS' in abbreviated form.<br>
    ```
