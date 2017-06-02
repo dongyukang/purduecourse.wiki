@@ -63,7 +63,7 @@ There are six public **course** properties that user can access.
     ```
 
 #### Methods
- - course($course) <br>
+ - **course($course)** <br>
    This method pulls all information about $course. **$course must be separated by one space ex) 'CS 180'**.<br>
    - Method Chaining <br>
      According to [Purdue API Entities Hierarchy](https://github.com/Purdue-io/PurdueApi/wiki/OData-Entities), 
@@ -73,18 +73,18 @@ There are six public **course** properties that user can access.
         When using all() method, such as ``` Purdue::fall(2016)->course('cs 180')->all(); ```, then every entities 
         will be returned during fall 2016 semester. (From 'Classes' ~ 'Instructors')
       - only() // still in development  
- - countCourses() <br>
+ - **countCourses()** <br>
    It returns a number of courses. For example, 'PHYS 172' has two courses, regular and honors. 
    ```
    Purdue::course('phys 172')->countCourses(); // 2
    ```
- - subjects() <br>
+ - **subjects()** <br>
    Returns all of subjects such as 'CS' in abbreviated form.<br>
    ```
    Purdue::fall(2015)->subjects();
    ```
 
- - subject($subject_abbv)<br>
+ - **subject($subject_abbv)**<br>
    - Method Chaining <br> 
       - getSubjectDetails() <br>
         Return all of subject details. <br>
