@@ -28,9 +28,9 @@ Each class has several sections.
       - **getSectionInfo()**
          - Return an array of sections corresponding to each class.
 
-         ```
-         Purdue::course('cs 180')->classes()->sections()->getSectionInfo()
-         ```
+           ```
+           Purdue::course('cs 180')->classes()->sections()->getSectionInfo()
+           ```
 
       - **spaceGreaterThan($space)**
       - **spaceLessThan($space)**
