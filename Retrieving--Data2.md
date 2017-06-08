@@ -8,7 +8,7 @@ In Purdue course structure, a course can have more than one classes being lectur
    - **getClassInfo()**
 
      ```
-     Purdue::course('cs 180')->classses()->getClassInfo();
+     Purdue::course('cs 180')->classes()->getClassInfo();
      ```
 
      - **getClassInfo()** will return each class's information along with sections in array form.  
