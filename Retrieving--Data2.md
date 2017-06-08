@@ -29,7 +29,7 @@ Each class has several sections.
            ```
            Purdue::course('cs 180')->classes()->sections()->getSectionInfo()
            ```
-
+   - **Filtering Methods**
       - **spaceGreaterThan($space)**
         - Returns arrays of sections that have 'Remaining Space' greater than $space. 
       
