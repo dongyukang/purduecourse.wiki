@@ -33,7 +33,28 @@ Each class has several sections.
            ```
 
       - **spaceGreaterThan($space)**
+        - Returns arrays of sections that have 'Remaining Space' greater than $space. 
+      
+        ```
+        Purdue::course('cs 180')->classes()->sections()->spaceGreaterThan(30)->getSectionInfo();
+        ```
+
       - **spaceLessThan($space)**
+        - Returns arrays of sections that have 'Remaining Space' less than $space.
+        
+        ```
+        Purdue::course('cs 180')->classes()->sections()->spaceLessThan(30)->getSectionInfo();
+        ```
+        And these two ```spaceGreaterThan($space)``` and ```spaceLessThan($space)``` can be combined together.
+   
+        ```
+        Purdue::course('cs 180')
+                ->classes()
+                ->sections()
+                ->spaceGreaterThan(20)
+                ->spaceLessThan(60)
+                ->getSectionInfo();
+        ```
 
 
  
