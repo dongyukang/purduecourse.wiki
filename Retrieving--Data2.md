@@ -1,5 +1,3 @@
-## Retrieving Data (Continue)
-
 ### Classes (A Class inherited from Course)
 
 In Purdue course structure, a course can have more than one classes being lectured by different instructors.
