@@ -62,7 +62,7 @@ There are six public **course** properties that user can access.
      has 'Instructors'.     
       - all() <br>
         When using all() method, such as ``` Purdue::fall(2016)->course('cs 180')->all(); ```, then every entities 
-        will be returned during fall 2016 semester. (From 'Classes' ~ 'Instructors')
+        will be returned during fall 2016 semester in array form. (From 'Classes' ~ 'Instructors')
  - **countCourses()** <br>
    It returns a number of courses. For example, 'PHYS 172' has two courses, regular and honors. 
    ```
