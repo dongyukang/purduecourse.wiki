@@ -77,7 +77,7 @@ There are six public **course** properties that user can access.
  - **subject($subject_abbv)**<br>
    - Method Chaining <br> 
       - getSubjectDetails() <br>
-        Return all of subject details. For more detail, refer to [Structure](https://github.com/dongyukang/purduecourse/wiki/Structure)<br>
+        Return all of subject details in array form. For more detail, refer to [Structure](https://github.com/dongyukang/purduecourse/wiki/Structure)<br>
         1. CourseId
         2. CourseClusterId
         3. Number
