@@ -61,7 +61,7 @@ Each class has several sections.
                 ->spaceLessThan(30)
                 ->getSections();
         ```
-        And these methods can be combined together.
+        And these methods can be combined.
    
         ```
         Purdue::course('cs 180')
