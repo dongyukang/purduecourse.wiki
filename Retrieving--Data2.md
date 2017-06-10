@@ -67,6 +67,7 @@ Each class has several sections.
         Purdue::course('cs 180')
                 ->classes()
                 ->sections()
+                ->type('Laboratory')
                 ->spaceGreaterThan(20)
                 ->spaceLessThan(60)
                 ->getSections();
