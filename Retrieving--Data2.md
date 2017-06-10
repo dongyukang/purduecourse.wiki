@@ -5,10 +5,10 @@ In Purdue course structure, a course can have more than one classes being lectur
 - **Methods**
    - **classes()**
      - It loads all classes given course. 
-   - **getClassInfo()**
+   - **getClasses()**
 
      ```
-     Purdue::course('cs 180')->classes()->getClassInfo();
+     Purdue::course('cs 180')->classes()->getClasses();
      ```
 
      - **getClassInfo()** will return each class's information along with sections in array form.  
@@ -23,33 +23,43 @@ Each class has several sections.
    - **Methods**
       - **sections()**
          - Loads all sections corresponding to each class. 
-      - **getSectionInfo()**
+      - **getSections()**
          - Return an array of sections corresponding to each class.
 
            ```
-           Purdue::course('cs 180')->classes()->sections()->getSectionInfo()
+           Purdue::course('cs 180')->classes()->sections()->getSections()
            ```
    - **Filtering Methods**
+      - **type($type)**
+        - Returns sections that 'Type' is matched with $type. 'CS 180' has 'Lecture' and 'Laboratory'.
+        
+        ```
+        Purdue::course('cs 180')
+               ->classes()
+               ->sections()
+               ->type('Lecture')
+               ->getSections();
+        ```
       - **spaceGreaterThan($space)**
-        - Returns arrays of sections that have 'Remaining Space' greater than $space. 
+        - Returns sections that have 'Remaining Space' greater than $space. 
       
         ```
         Purdue::course('cs 180')
                 ->classes()
                 ->sections()
                 ->spaceGreaterThan(30)
-                ->getSectionInfo();
+                ->getSections();
         ```
 
       - **spaceLessThan($space)**
-        - Returns arrays of sections that have 'Remaining Space' less than $space.
+        - Returns sections that have 'Remaining Space' less than $space.
         
         ```
         Purdue::course('cs 180')
                 ->classes()
                 ->sections()
                 ->spaceLessThan(30)
-                ->getSectionInfo();
+                ->getSections();
         ```
         And these two ```spaceGreaterThan($space)``` and ```spaceLessThan($space)``` can be combined together.
    
@@ -59,7 +69,7 @@ Each class has several sections.
                 ->sections()
                 ->spaceGreaterThan(20)
                 ->spaceLessThan(60)
-                ->getSectionInfo();
+                ->getSections();
         ```
 
 
