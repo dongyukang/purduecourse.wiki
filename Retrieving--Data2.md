@@ -42,6 +42,14 @@ Each class has several sections.
         ```
       - **excludeLecture()**
         - Returns all section types except 'Lecture'.
+
+        ```
+        Purdue::course('cs 180')
+              ->classes()
+              ->sections()
+              ->excludeLecture()
+              ->getSections();
+        ```
       - **spaceGreaterThan($space)**
         - Returns sections that have 'Remaining Space' greater than $space. 
       
