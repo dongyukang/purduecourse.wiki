@@ -40,6 +40,8 @@ Each class has several sections.
                ->type('Lecture')
                ->getSections();
         ```
+      - **excludeLecture()**
+        - Returns all section types except 'Lecture'.
       - **spaceGreaterThan($space)**
         - Returns sections that have 'Remaining Space' greater than $space. 
       
