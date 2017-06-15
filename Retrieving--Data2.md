@@ -11,7 +11,9 @@ In Purdue course structure, a course can have more than one classes being lectur
      // '93ef5e13-de68-4817-a83d-3342129a7d89' => Modern Mechanics-Honors
      //  Get all classes of 'Modern Mechanics-Honors'
 
-     Purdue::course('phys 172')->classesByCourseId('93ef5e13-de68-4817-a83d-3342129a7d89')->getClasses();
+     Purdue::course('phys 172')
+             ->classesByCourseId('93ef5e13-de68-4817-a83d-3342129a7d89')
+             ->getClasses();
      ```
    - **getClasses()**
 
