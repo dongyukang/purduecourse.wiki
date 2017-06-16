@@ -69,7 +69,12 @@ There are six public **course** properties that user can access.
    Purdue::course('phys 172')->countCourses(); // 2
    ```
  - **subjects()** <br>
-   Returns all of subjects such as 'CS' in abbreviated form.<br>
+   Returns information of all of subjects in array form.<br>
+   It returns 
+      - SubjectId
+      - SubjectClusterId
+      - Name
+      - Abbreviation
    ```
    Purdue::fall(2015)->subjects();
    ```
