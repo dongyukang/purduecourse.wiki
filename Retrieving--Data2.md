@@ -50,14 +50,14 @@ Each class has several sections.
                ->type('Lecture')
                ->getSections();
         ```
-      - **excludeLecture()**
-        - Returns all section types except 'Lecture'.
+      - **excludeType($type)**
+        - Returns all section types except $type.
 
         ```
         Purdue::course('cs 180')
               ->classes()
               ->sections()
-              ->excludeLecture()
+              ->excludeType('Lecture')
               ->getSections();
         ```
       - **spaceGreaterThan($space)**
