@@ -37,7 +37,7 @@ Each class has several sections.
          - Return an array of sections corresponding to each class.
 
            ```
-           Purdue::course('cs 180')->classes()->sections()->getSections()
+           Purdue::course('cs 180')->classes()->sections()->getSections();
            ```
    - **Filtering Methods**
       - **type($type)**
